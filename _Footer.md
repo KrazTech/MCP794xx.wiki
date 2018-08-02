@@ -1,0 +1,1 @@
+Should you happen to find any errors, typos, or omissions please contact chris@kraztech.ca 
