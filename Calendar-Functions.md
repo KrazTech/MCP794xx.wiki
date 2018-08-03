@@ -173,14 +173,131 @@ RTC.setCalendar(-2, -12, -7); // Sets the calendar to year xx00, Janurary 1'st
 
 ### `int getYear();`
 
+This function returns the year value from the RTC.
+
+Parameter|Description
+---------|-----------
+return value| integer value, returns the last two digits for the year from the RTC module
+
+Usage:
+```
+MCP794xx RTC;
+int year;
+
+RTC.setYear(45); // Sets the year to xx45
+
+year = RTC.getYear(); // Returns 45
+
+RTC.setYear(3); // Sets the year to xx03
+
+year = RTC.getYear(); // Returns 3
+
+RTC.setYear(123); // Sets the year to xx99
+
+year = RTC.getYear(); // Returns 99
+
+RTC.setYear(-34); // Sets the year to xx00
+
+year = RTC.getYear(); // Returns 0
+
+```
+
 ***
 
 ### `int getMonth();`
+
+This function returns the month value from the RTC.
+
+Parameter|Description
+---------|-----------
+return value| integer value, returns the month from the RTC module
+
+Usage:
+```
+MCP794xx RTC;
+
+int month;
+
+RTC.setMonth(3); // Sets the month to March
+
+month = RTC.getMonth(); // Returns 3 -> _MAR -> March
+
+RTC.setMonth(_OCT); // Sets the month to October
+
+month = RTC.getMonth(); // Returns 10 -> _OCT -> October
+
+RTC.setMonth(23); // Sets the month to December
+
+month = RTC.getMonth(); // Returns 12 -> _DEC -> December
+
+RTC.setMonth(-1); // Sets the month to January
+
+month = RTC.getMonth(); // Returns 1 -> _JAN -> January
+```
+
 
 ***
 
 ### `int getDate();`
 
+This function returns the date value from the RTC.
+
+Parameter|Description
+---------|-----------
+return value| integer value, returns the date from the RTC module
+
+Usage:
+```
+MCP794xx RTC;
+
+int date;
+
+RTC.setDate(23); // Sets the date to the 23'rd
+
+date = RTC.getDate(); // Returns 23
+
+RTC.setDate(6); // Sets the date to the 5'th
+
+date = RTC.getDate(); // Returns 5
+
+RTC.setDate(44); // Sets the date to the 31'st
+
+date = RTC.getDate(); // Returns 31
+
+RTC.setDate(-3); // Sets the date to the 1'st
+
+date = RTC.getDate(); // Returns 1
+```
+
 ***
 
 ### `int getWeekday();`
+
+This function returns the weekday value from the RTC.
+
+Parameter|Description
+---------|-----------
+return value| integer value, returns the day of the week from the RTC module
+
+Usage:
+```
+MCP794xx RTC;
+
+int weekday;
+
+RTC.setWeekday(3); // Sets the weekday to Wednesday (if library def. are used)
+
+weekday = RTC.getWeekday(); // Returns 3 -> _WED -> Wednesday
+
+RTC.setWeekday(_FRI); // Sets the weekday to Friday
+
+weekday = RTC.getWeekday(); // Returns 5 -> _FRI -> Friday
+
+RTC.setWeekday(10); // Sets the weekday to Sunday (if library def. are used)
+
+weekday = RTC.getWeekday(); // Returns 7 -> _SUN -> Sunday
+
+RTC.setWeekday(-1); // Sets the weekdat to Monday (if library def. are used)
+
+weekday = RTC.getWeekday(); // Returns 1 -> _MON -> Monday
+```
